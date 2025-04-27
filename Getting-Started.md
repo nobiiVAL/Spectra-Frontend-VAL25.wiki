@@ -9,3 +9,12 @@ There are technically two ways to install the frontend. One is significantly eas
 ## Method 2: Yarn
 
 Using **Yarn** is a little more involved, but still relatively simple as long as directions are followed step-by-step.
+
+#Global Prerequisites
+
+No matter which method you choose, you'll want to install a few things first.
+
+* [Git for Windows](https://git-scm.com/downloads/win)
+* [The Spectra Client](https://valospectra.com/download)
+
+Once both of these are installed, go ahead and choose the appropriate method, then follow the installation instructions.
