@@ -16,11 +16,21 @@ Once these have been installed, go ahead and follow these steps:
 1. Open your Windows Explorer and find the place you'd like to install the frontend. This can be anywhere (your Desktop, Documents, etc.). Once you've got the location, copy it as a path.
 2. Open up a PowerShell or Command Prompt window by going to your Windows Search (Win + S) and typing "cmd". You'll want to type the following:
 
-`cd [YOUR FILE PATH]`
+```
+cd [YOUR FILE PATH]
+```
+
 then,
-`git clone https://github.com/itsnobii/Spectra-Frontend-VCT25.git`
+
+```
+git clone https://github.com/itsnobii/Spectra-Frontend-VCT25.git
+```
+
 and lastly,
-`cd Spectra-Frontend-VCT25`
+
+```
+cd Spectra-Frontend-VCT25
+```
 
 3. Make a directory inside this folder titled "config", and within that directory, create a new text file. Rename this file "config.json" (remove the .txt).
 
