@@ -38,7 +38,7 @@ cd Spectra-Frontend-VCT25
 
 ```
 {
-  "serverEndpoint": "https://valospectra.com:5200",
+  "serverEndpoint": "http://localhost:5200",
   "redirectUrl": "https://valospectra.com",
   "sponsorImageUrls": ["/assets/misc/logo.webp"],
   "sponsorImageRotateSpeed": 5000,
@@ -47,7 +47,9 @@ cd Spectra-Frontend-VCT25
   "attackerColorShieldCurrency": "#ff838f",
   "defenderColorPrimary": "#25ac79",
   "defenderColorSecondary": "#61eab6",
-  "defenderColorShieldCurrency": "#61eab6"
+  "defenderColorShieldCurrency": "#61eab6",
+  "showEventName: true,
+  "eventName": "Spectra Invitational 2025"
 }
 ```
 
