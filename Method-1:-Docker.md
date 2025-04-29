@@ -38,7 +38,7 @@ cd Spectra-Frontend-VCT25
 
 ```
 {
-  "serverEndpoint": "http://localhost:5200",
+  "serverEndpoint": "https://na.valospectra.com:5200",
   "redirectUrl": "https://valospectra.com",
   "sponsorImageUrls": ["/assets/misc/logo.webp"],
   "sponsorImageRotateSpeed": 5000,
