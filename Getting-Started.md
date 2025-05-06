@@ -10,7 +10,7 @@ There are technically two ways to install the frontend. One is significantly eas
 
 Using **Yarn** is a little more involved, but still relatively simple as long as directions are followed step-by-step.
 
-#Global Prerequisites
+# Global Prerequisites
 
 No matter which method you choose, you'll want to install a few things first.
 
