@@ -31,6 +31,8 @@ _**Note:** The default graphic is live, which is new and does not support WebGL2
 2. Add the agent select as a browser source in OBS, and then go to **Tools > DistroAV NDI® Settings**, and check "Main Output".
 3. Add an NDI input in vMix, and OBS should be there, showing the graphic.
 
+If at any point you’d like to use the old **non-live** agent select graphic, you can still do so by appending `/legacy` to the very end of the link.
+
 ## Autoswitch
 
 Some folks prefer to have full control over when a particular graphic is shown, which is why we give different links for the different game states. If you’d like an easier approach that combines agent select and the regular overlay, switching automatically when the game begins, change the link from the default (which says `overlay` in it) and replace it with `autoswitch`.
